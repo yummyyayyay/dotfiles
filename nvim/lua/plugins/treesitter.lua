@@ -5,11 +5,11 @@ return {
         config = function()
             -- Fix , call setup directly from nvim-treesitter instead of .configs
             require("nvim-treesitter").setup({
-                ensure_installed = { "lua", "python", "javascript", "java", "c", "c++", "typescriipt", "go", "rust", "markdown"}, 
+                ensure_installed = { "lua", "python", "javascript", "java", "c", "c++", "typescript", "go", "rust", "markdown"}, 
 
                 highlight = {
                     enable = true,
-                    additional_vim_regex_hightlighting = false,
+                    additional_vim_regex_highlighting = false,
                 },
             })
         end,
