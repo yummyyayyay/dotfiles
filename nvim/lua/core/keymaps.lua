@@ -15,9 +15,8 @@ vim.keymap.set('n', '<leader>i', '<C-i>', { silent = true })
 vim.keymap.set('n', 'gr', vim.lsp.buf.references, { silent = true })
 
 -- Toggle the sidebar File Tree ( don't know what exactly this does , but lets ask about this later, it uses space + b) 
-
 vim.keymap.set('n', '<leader>b', ':NvimTreeToggle<CR>', { silent = true })
-
+vim.keymap.set('n', '<leader>bf', ':NvimTreeFocus<CR>', { silent = true })
 -- keymap for the lazy 
 vim.keymap.set('n', '<leader>l', '<cmd>Lazy<CR>', { silent = true})
 
